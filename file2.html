@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - Dashboard Utama</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #09070f;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #ffffff;
+        }
+
+        /* 🧭 ATAS: BAR NAVIGASI */
+        .navbar {
+            background-color: #13111c;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #2a2538;
+        }
+
+        .navbar .logo {
+            color: #ffd700;
+            font-size: 1.4rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .btn-logout {
+            background-color: transparent;
+            border: 1px solid #ff4d4d;
+            color: #ff4d4d;
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .btn-logout:hover {
+            background-color: #ff4d4d;
+            color: #ffffff;
+            box-shadow: 0 0 10px rgba(255, 77, 77, 0.4);
+        }
+
+        /* 📦 TENGAH: WADAH UTAMA KONTEN */
+        .main-container {
+            max-width: 800px;
+            margin: 60px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .welcome-card {
+            background-color: #13111c;
+            border: 1px solid #2a2538;
+            border-radius: 16px;
+            padding: 50px 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .welcome-card h1 {
+            color: #ffd700;
+            font-size: 2.5rem;
+            margin-top: 0;
+        }
+
+        .welcome-card p {
+            color: #cbd5e0;
+            line-height: 1.8;
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+        }
+
+        /* Aksesori garis pemanis */
+        .garis-pemanis {
+            width: 80px;
+            height: 3px;
+            background-color: #ffd700;
+            margin: 20px auto;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="logo">USER BENEDDETTA ONLY</div>
+        <button class="btn-logout" onclick="logout()">Keluar</button>
+    </div>
+
+    <div class="main-container">
+        <div class="welcome-card">
+            <h1>Selamat Datang, Tifosi ✨</h1>
+            <div class="garis-pemanis"></div>
+            <p> Welcome to user bennedeta my hero favorit gua di game MLBB atau yang di sebut Mobile Legend Bang Bang, jujur pengalaman hamba main MLBB terus menjadi user bennedeta sangat mantap prikitiw, cihuy my favorit gua.
+        </div>
+    </div>
+
+    <script>
+        // Fungsi untuk menendang user kembali ke halaman login
+        function logout() {
+            if (confirm("Apakah anda yakin ingin keluar dari sistem?")) {
+                window.location.href = "index.html";
+            }
+        }
+    </script>
+
+</body>
+</html>
